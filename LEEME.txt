@@ -1,0 +1,53 @@
+KÓVIA — SITIO WEB ESTÁTICO
+================================
+
+CONTENIDO
+- index.html: página principal
+- terminos.html: términos y condiciones (borrador)
+- privacidad.html: política de privacidad y tratamiento de datos (borrador)
+- styles.css / app.js
+- assets/: logotipo, banner y favicon generados para KÓVIA
+
+CÓMO PROBAR
+1. Descomprime el ZIP.
+2. Abre index.html en un navegador.
+3. Para publicarlo, sube todo el contenido de la carpeta (manteniendo la estructura) al hosting del dominio.
+
+DATOS TOMADOS DEL CERTIFICADO SUMINISTRADO
+- Razón social que aparece en el encabezado: KOVIA
+- NIT: 900342033-5
+- Matrícula: 254373-58
+- Domicilio principal: Cali
+- Dirección: CL 34 NORTE # 51 - 737 CS 16
+- Correo comercial: contacto@koviashop.site
+- Teléfono comercial: 3000734739
+- Correo de notificación judicial: consultoriosolu@gmail.com
+- Cámara: Cámara de Comercio de Cali
+- Fecha de expedición visible: 10/12/2026
+- Último año renovado: 2026
+- Fecha de renovación: 1 de septiembre de 2026
+- Código de verificación visible: 08668RGY5U
+
+ALERTAS DOCUMENTALES — NO OMITIR
+1. El PDF recibido contiene una sola página, pero esa página está marcada como “Página 1 de 7”. No se pudo revisar el resto del certificado.
+2. El encabezado identifica la razón social como “KOVIA”, pero el párrafo final de notificaciones dice “KOLVIA SI autorizó...”. No se corrigió ni se intentó resolver esa diferencia.
+3. El archivo de instrucciones del usuario no contiene copy comercial de productos; por eso el sitio presenta la marca y deja el catálogo como “próximamente”.
+4. El certificado visible no muestra un campo explícito de página web. El dominio koviashop.site se toma del correo comercial, no se afirma que la Cámara lo haya certificado como sitio web.
+5. El tipo de entidad y la naturaleza jurídica no se deducen de la página recibida.
+
+ANTES DE PUBLICAR / USAR PARA META
+- Solicitar y revisar el certificado completo vigente (las 7 páginas) y confirmar la diferencia KOVIA/KOLVIA SI.
+- Confirmar que KOVIA es el nombre legal exacto y que el NIT/dirección/teléfono siguen vigentes.
+- Confirmar titularidad y control del dominio koviashop.site, y configurar HTTPS.
+- Confirmar que el correo comercial y el correo judicial se mantienen activos.
+- Completar el catálogo real y publicar por cada producto sus características, precio total, disponibilidad, envío, pago y garantías antes de vender.
+- Revisar con asesoría jurídica colombiana los términos y la política de datos según el flujo real de ventas, proveedores, conservación y autorizaciones.
+- Si se activa formulario, píxel, Analytics, CRM, checkout, pasarela o remarketing, actualizar la política de privacidad y los avisos/consentimientos.
+- El sitio no tiene carrito, pagos, formulario de captura ni sistema de pedidos.
+
+REFERENCIAS NORMATIVAS CONSULTADAS
+- Ley 1581 de 2012: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981
+- Ley 1480 de 2011: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44306
+- Ley 2439 de 2024: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=257116
+
+Este paquete es una base web editable, no una certificación de cumplimiento legal ni una aprobación de Meta.
